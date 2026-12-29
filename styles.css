@@ -141,7 +141,14 @@ p {
 .crash {
     height: 170px;
     width: 170px;
-    background-color: yellow;
+    background-color: #EDE56B;
     border-radius: 50%;
 
+
+}
+
+.ct {
+    height: 160px;
+    width: 160px;
+    border: 7px solid #BAB457;
 }
