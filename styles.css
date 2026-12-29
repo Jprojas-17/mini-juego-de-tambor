@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    background-color: #1D356D;
+}
+
+.momo-signature-regular {
+    font-family: "Momo Signature", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.new-rocker-regular {
+    font-family: "New Rocker", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.container {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.principle {
+    background-color: #52366F;
+    background-image: linear-gradient(to bottom, #52366F, #1D356D);
+    height: 210px;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.imgcont {
+    height: 200px;
+}
+
+.lil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    margin: 0;
+    height: 50px;
+    text-align: center;
+    font-family: 'New Rocker';
+    font-size: 50px;
+    text-shadow: 5px 5px 1px #C23E73;
+}
+
+#logo {
+    height: 150px;
+    width: 120px;
+    
+}
+
+img {
+    height: 150px;
+    width: auto;
+    margin: 0;
+    object-fit: fill;
+    
+}
+
+.instruments {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 60vh;
+    justify-content: space-around;
+}
+
+.fila {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.one{
+    height: 29vh;
+}
+
+.two {
+    height: 29vh;
+}
+
+.tom-1 {
+    height: 150px;
+    width: 150px;
+    background-color: beige;
+    border-radius: 50%;
+    border: 10px solid #C23E73;
+}
+.thing {
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+    border: 10px dotted #86396E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    font-family: 'Momo Signature';
+    font-size: 50px;
+    margin: 0;
+}
+
+
+.tom-2 {
+    height: 150px;
+    width: 150px;
+    background-color: beige;
+    border-radius: 50%;
+    border: 10px solid #C23E73;
+}
+
+.tom-3 {
+    height: 150px;
+    width: 150px;
+    background-color: beige;
+    border-radius: 50%;
+    border: 10px solid #C23E73;
+}
+
+.tom-4 {
+    height: 150px;
+    width: 150px;
+    background-color: beige;
+    border-radius: 50%;
+    border: 10px solid #C23E73;
+}
+
+.crash {
+    height: 170px;
+    width: 170px;
+    background-color: yellow;
+    border-radius: 50%;
+
+}
