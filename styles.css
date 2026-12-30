@@ -187,8 +187,22 @@ p {
     border-color: transparent;
 }
 
+.foot {
+    display: flex;
+    flex-direction: row;
+    height: 20vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #52366F;
+    background-image: linear-gradient(to top, #52366F, #1D356D);
+}
 
-
+footer {
+    font-family: 'New Rocker';
+    color: #C23E73;
+    font-size: 20px;
+    text-shadow: 1px 1px 1px black;
+}
 
 
 
