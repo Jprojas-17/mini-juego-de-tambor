@@ -172,5 +172,24 @@ p {
     color: beige;
 }
 
+.snare {
+    height: 170px;
+    width: 170px;
+    background-color: gray;
+    border-radius: 50%;
+    background-image: url('./snare-image-sinfondo.png');
+    background-size: cover;
+}
+
+.st {
+    height: 150px;
+    width: 150px;
+    border-color: transparent;
+}
+
+
+
+
+
 
 
